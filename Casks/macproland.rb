@@ -7,7 +7,13 @@ cask "macproland" do
   desc "Keyboard-driven tiling window manager with workspaces"
   homepage "https://macproland.com/"
 
+  livecheck do
+    url "https://macproland.com/download/version.txt"
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
+
   depends_on arch: :arm64
+  depends_on macos: :golden_gate
 
   app "Macproland.app"
   binary "#{appdir}/Macproland.app/Contents/MacOS/macproland"
