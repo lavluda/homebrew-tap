@@ -1,6 +1,6 @@
 cask "cd-switcher" do
-  version "0.3.0"
-  sha256 "c3f1b437261bbe845d42e2746c5bb6e84d19af064113d0b9ba7cdd6a5f01f835"
+  version "0.3.1"
+  sha256 "4e94cd77ea698191f14c5c34338d98c0cc4836ce264ec3abf616c932d78f7eff"
 
   url "https://github.com/lavluda/cd-switcher/releases/download/v#{version}/cd-switcher-darwin-universal.dmg"
   name "CD-Switcher"
