@@ -1,6 +1,6 @@
 cask "macproland" do
-  version "0.3.0"
-  sha256 "1ddb07609376ee3708ca3dc293cb989b328903c8eb3b8a1ef57fa7c1c8f1d9d9"
+  version "0.3.1"
+  sha256 "d980d397d58154ac65a3e1b1e1369af589e1ce6fd4b1e74ef5df2d38bfebc00e"
 
   url "https://macproland.com/download/Macproland-#{version}.zip"
   name "Macproland"
@@ -13,7 +13,7 @@ cask "macproland" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: :golden_gate
+  depends_on macos: :tahoe
 
   app "Macproland.app"
   binary "#{appdir}/Macproland.app/Contents/MacOS/macproland"
