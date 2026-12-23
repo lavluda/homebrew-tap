@@ -1,6 +1,6 @@
 cask "macproland" do
-  version "0.3.1"
-  sha256 "d980d397d58154ac65a3e1b1e1369af589e1ce6fd4b1e74ef5df2d38bfebc00e"
+  version "0.4.0"
+  sha256 "d55882620225febd049f6f163b9814f707e852d02c1fe3baef462c1ea7efe4a1"
 
   url "https://macproland.com/download/Macproland-#{version}.zip"
   name "Macproland"
