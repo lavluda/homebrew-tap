@@ -5,12 +5,12 @@
 class K8sPodsViewer < Formula
   desc "Terminal UI for watching live pod CPU and memory usage in Kubernetes"
   homepage "https://github.com/lavluda/k8s-pods-viewer"
-  version "1.6.2"
+  version "1.7.0"
   license "Apache-2.0"
 
   on_macos do
-    url "https://github.com/lavluda/k8s-pods-viewer/releases/download/v1.6.2/k8s-pods-viewer_Darwin_all.tar.gz"
-    sha256 "ed7f66dd8ca86b6823dc72991756df9d3f0cc02f73570a9d39ab9a2de5d13353"
+    url "https://github.com/lavluda/k8s-pods-viewer/releases/download/v1.7.0/k8s-pods-viewer_Darwin_all.tar.gz"
+    sha256 "de0803a7da09b8ce5c626d519f81c5483a1de039d084af50e9aadabff7f57299"
 
     define_method(:install) do
       bin.install "k8s-pods-viewer"
@@ -19,15 +19,15 @@ class K8sPodsViewer < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lavluda/k8s-pods-viewer/releases/download/v1.6.2/k8s-pods-viewer_Linux_x86_64.tar.gz"
-      sha256 "6bf2ea9fd5d4d7e3ef65a0f4aede88e511a6280b37548a9e4d0379d2e5b4538a"
+      url "https://github.com/lavluda/k8s-pods-viewer/releases/download/v1.7.0/k8s-pods-viewer_Linux_x86_64.tar.gz"
+      sha256 "c5f36feacbbbba58987646174d8bc615fb2c6af84a0e1f24881d1934a7022b73"
       define_method(:install) do
         bin.install "k8s-pods-viewer"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lavluda/k8s-pods-viewer/releases/download/v1.6.2/k8s-pods-viewer_Linux_arm64.tar.gz"
-      sha256 "b50587e7bf4a8feab6ce01b9582b46c1225e43bd622434f2589be817b1a162a0"
+      url "https://github.com/lavluda/k8s-pods-viewer/releases/download/v1.7.0/k8s-pods-viewer_Linux_arm64.tar.gz"
+      sha256 "81fefc6bfb19d524530d7b230fe37dfc5b575fb382d0a9d91321fbdc948f515f"
       define_method(:install) do
         bin.install "k8s-pods-viewer"
       end
